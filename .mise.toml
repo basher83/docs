@@ -23,10 +23,10 @@ jq = "latest"                          # JSON processor
 
 # Run CI checks locally
 
-act = "0.2.89"
+act = "0.2.99"
 prek = "0.4.11"
 markdownlint-cli2 = "0.23.2"
-prettier = "3.9.6"
+prettier = "3.10.2"
 
 [env]
 # Set environment variables used by tasks
@@ -85,7 +85,7 @@ else
   echo "⚠️  Act not installed, skipping symlink setup"
 fi
 '''
-tools = { "act" = "0.2.89" }
+tools = { "act" = "0.2.99" }
 
 [tasks."setup:mcp"]
 description = "Generate .mcp.json from template using Infisical secrets"
